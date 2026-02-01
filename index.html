@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="he">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Welcome to Chat App</h1>
+    <p>Name: <span id="username"></span></p>
+    <button id="btn-logout" onclick="logout()">Logout</button>
+    <div id="chat-container">
+      <div id="messages"></div>
+      <div id="typing-indicator" class="typing-status"></div>
+      <form id="message-form">
+        <input type="text" id="message-input" placeholder="Type your message..." required />
+        <button type="submit" id="btn-send">Send</button>
+      </form>
+    <script src="sdk.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
